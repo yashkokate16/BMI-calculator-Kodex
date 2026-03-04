@@ -44,6 +44,7 @@ btn.addEventListener("click", () =>{
 
    localStorage.setItem("height", height)
    localStorage.setItem("weight", weight)
+   localStorage.setItem("color", progress.style.background )
 
 
 })
@@ -55,6 +56,7 @@ let savedCategory = localStorage.getItem("category")
 
 let savedHeight = localStorage.getItem("height")
 let savedWeight= localStorage.getItem("weight")
+let savedColor = localStorage.getItem("color")
 
 
 if(savedBmi && savedCategory){
@@ -63,6 +65,7 @@ if(savedBmi && savedCategory){
      
     height.value = savedHeight * 100
     weight.value = savedWeight
+    progress.style.background = savedColor;
 
      let meterValue = (savedBmi / 40) * 100
      progress.style.width = meterValue + "%"
